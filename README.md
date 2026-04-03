@@ -8,9 +8,9 @@ Nessa atividade, você deverá montar a página inicial do projeto escolhido, a 
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
-- Proposta de projeto escolhida:
+- Nome: Henrique Shevchenko
+- Matricula: 915990
+- Proposta de projeto escolhida: Autores e suas obras
 - Breve descrição sobre seu projeto:
 
 

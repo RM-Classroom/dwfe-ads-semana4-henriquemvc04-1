@@ -3,23 +3,62 @@ body {
     padding: 0;
 }
 
+hr {
+    padding-top: 0px;
+}
+
 /*  Logo da página*/
-.logoPagina{
-height: 19%px;
-width: 10%;
-text-align: left;
+.logoPagina {
+    height: 25%;
+    width: 10%;
+    padding: 0.1%;
 }
 
 header {
     display: flex;
-    padding-bottom: 30px;
 }
+
 /*  Pesquisa da página*/
-input{
+input {
     border-radius: 8px;
     width: 80%;
     text-align: center;
     height: 35px;
-    margin: 40px
+    margin: 40px;
 }
 
+/* Foto do Autor*/
+.autor {
+    display: flex;
+    padding-left: 8%;
+    gap: 0.1%;
+    padding-right: 8%;
+}
+
+/* Informacoes do Autor*/
+.fotoAutor {
+    padding: 1%;
+    height: 35%;
+    width: auto;
+    border-radius: 40px;
+}
+
+.textoAutor {
+    border: 2px solid black;
+    border-radius: 20px;
+    padding: 2%;
+    text-align: justify;
+    background-color: rgb(206, 203, 203);
+    width: auto;
+}
+
+.link {
+    text-decoration: none;
+    color: rgb(92, 92, 236);
+}
+
+h1 {
+    text-align: center;
+    color: rgb(92, 92, 236);
+    padding: 1%;
+}

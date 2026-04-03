@@ -11,11 +11,11 @@ Nessa atividade, você deverá montar a página inicial do projeto escolhido, a 
 - Nome: Henrique Shevchenko
 - Matricula: 915990
 - Proposta de projeto escolhida: Autores e suas obras
-- Breve descrição sobre seu projeto:
+- Breve descrição sobre seu projeto: Um site dedicado a mangakas e suas obras
 
 
 ## Print do(s) wireframe(s) criado
-> Sugestão, use o Excalidraw para isso. Utilize esse [template básico](https://excalidraw.com/#json=LU-8hwcQEwzk11FwO8Opo,qPU9K6cNUEzlXzwOuKMIlQ) para você começar. 
+[template básico](./public/images/wireframe.png)
 
 <<  COLOQUE A IMAGEM AQUI >>
 

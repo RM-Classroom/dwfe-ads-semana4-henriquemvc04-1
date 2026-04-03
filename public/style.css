@@ -1,3 +1,25 @@
 body {
-    background-color: aquamarine;
+    margin: 0;
+    padding: 0;
 }
+
+/*  Logo da página*/
+.logoPagina{
+height: 19%px;
+width: 10%;
+text-align: left;
+}
+
+header {
+    display: flex;
+    padding-bottom: 30px;
+}
+/*  Pesquisa da página*/
+input{
+    border-radius: 8px;
+    width: 80%;
+    text-align: center;
+    height: 35px;
+    margin: 40px
+}
+

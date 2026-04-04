@@ -15,12 +15,10 @@ Nessa atividade, você deverá montar a página inicial do projeto escolhido, a 
 
 
 ## Print do(s) wireframe(s) criado
-[template básico](./public/images/wireframe.png)
-
-<<  COLOQUE A IMAGEM AQUI >>
-
-
+![wireframe](./public/images/wireframe.png)
 
 ## Print da home-page criada
 
-<<  COLOQUE A IMAGEM AQUI >>
+![site finalizado](./public/images/autorSite.png)
+
+![site finalizado](./public/images/obrasSite.png)
